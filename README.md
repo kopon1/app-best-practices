@@ -43,6 +43,23 @@ cp -r app-best-practices/skills/app-best-practices .claude/skills/     # one pro
 
 Verify it loaded by asking Claude: `what skills do you have?`
 
+### Other agents
+
+The checklists are plain markdown — nothing in them is Claude-specific. Only the
+packaging is.
+
+| Agent | How it picks this up |
+|---|---|
+| Claude Code | `/plugin install`, or the skill folder in `.claude/skills/` |
+| Codex | `AGENTS.md` at the repo root; interface metadata in `agents/openai.yaml` |
+| Cursor, Windsurf, Jules, Amp | `AGENTS.md` |
+| Gemini CLI | `GEMINI.md` |
+| Anything else | Point it at `skills/app-best-practices/SKILL.md` |
+
+To use the checklists in your own project with a non-Claude agent, copy
+`skills/app-best-practices/` into the repo and reference it from your
+`AGENTS.md`.
+
 ## Usage
 
 You don't invoke it directly. It activates on what you're already doing.
