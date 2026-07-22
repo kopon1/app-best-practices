@@ -10,8 +10,8 @@ That shapes what a security issue means here. There is no runtime to exploit.
 The realistic risks are:
 
 1. **Incorrect security guidance.** A checklist item in
-   `references/security/SKILL.md`, `references/auth-and-permissions/SKILL.md`,
-   or `references/legal-and-compliance/SKILL.md` that is wrong or outdated could
+   `references/security.md`, `references/auth-and-permissions.md`,
+   or `references/legal-and-compliance.md` that is wrong or outdated could
    lead someone to ship an insecure application. This is the most serious kind
    of defect this project can have.
 2. **Prompt injection.** These files are read by an AI coding agent. Content

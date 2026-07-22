@@ -49,7 +49,7 @@ and inconsistent structure degrades how well it follows them.
 - **Bold** the non-negotiables. Sparingly — if everything is bold, nothing is.
 - Use a markdown table only when a decision matrix genuinely helps.
 - Name standards (WCAG, CLDR, OWASP, RFC numbers), not libraries or vendors.
-- Cross-reference siblings as `../topic-name/SKILL.md`.
+- Cross-reference siblings as `topic-name.md`.
 - No emoji. No introductory throat-clearing beyond two sentences.
 
 Where practice is genuinely split, pick a default and say why, rather than
@@ -58,8 +58,8 @@ what anyone ships.
 
 ## Adding a new reference file
 
-1. Create `references/your-topic/SKILL.md`.
-2. Add a row to the router table in `SKILL.md`, under the right group, with a
+1. Create `skills/app-best-practices/references/your-topic.md`.
+2. Add a row to the router table in `skills/app-best-practices/SKILL.md`, under the right group, with a
    trigger phrase describing when to load it.
 3. Cross-link from any related file, and check you're not duplicating one.
 4. Add a line to `CHANGELOG.md` under Unreleased.

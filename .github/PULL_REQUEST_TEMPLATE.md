@@ -28,6 +28,6 @@ date. Link the spec, official docs, or announcement.
 - [ ] States the failure mode, not just the rule.
 - [ ] Framework-agnostic — no library or vendor specifics.
 - [ ] Doesn't duplicate another reference file; cross-links instead.
-- [ ] Any cross-links I added resolve (`../topic/SKILL.md`).
-- [ ] New files are listed in the router table in `SKILL.md`.
+- [ ] Any cross-links I added resolve (`topic.md`).
+- [ ] New files are listed in the router table in `skills/app-best-practices/SKILL.md`.
 - [ ] Added a line to `CHANGELOG.md` under Unreleased.

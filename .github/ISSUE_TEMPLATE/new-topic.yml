@@ -14,7 +14,7 @@ body:
     id: name
     attributes:
       label: Proposed file name
-      placeholder: references/realtime-collaboration/SKILL.md
+      placeholder: references/realtime-collaboration.md
     validations:
       required: true
 

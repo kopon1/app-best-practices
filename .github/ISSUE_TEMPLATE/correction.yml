@@ -19,7 +19,7 @@ body:
     attributes:
       label: File
       description: Which reference file, and which section
-      placeholder: references/performance/SKILL.md — "Core Web Vitals"
+      placeholder: references/performance.md — "Core Web Vitals"
     validations:
       required: true
 

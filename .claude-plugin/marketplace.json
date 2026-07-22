@@ -1,0 +1,24 @@
+{
+  "name": "kopon1",
+  "owner": {
+    "name": "kopon1",
+    "url": "https://github.com/kopon1"
+  },
+  "description": "App quality checklists for coding agents, as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "app-best-practices",
+      "source": "./",
+      "description": "25 checklists covering what every app is expected to have and what agents routinely skip — empty and error states, destructive-action confirms, undo/redo, cursor and loading feedback, forms, tables, settings, AI chat UX, routing, page anatomy, visual design, performance, security, payments, email, legal and i18n.",
+      "category": "engineering",
+      "keywords": [
+        "best-practices",
+        "ux",
+        "checklists",
+        "code-review",
+        "accessibility",
+        "security"
+      ]
+    }
+  ]
+}

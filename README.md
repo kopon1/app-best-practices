@@ -19,18 +19,27 @@ particular backend — the checklists say *what* must exist, never *how*.
 
 ## Install
 
-Skills are plain folders. Copy this one into a skills directory:
+In Claude Code:
 
-```bash
-# Available in every project (personal)
-cp -r app-best-practices ~/.claude/skills/
-
-# Or scoped to one project (commit it, share it with the team)
-cp -r app-best-practices your-project/.claude/skills/
+```
+/plugin marketplace add kopon1/app-best-practices
+/plugin install app-best-practices@kopon1
 ```
 
-No dependencies, no build step, no config. Claude Code picks it up on the next
-session.
+That's it. No dependencies, no build step, no config.
+
+<details>
+<summary>Manual install</summary>
+
+Skills are plain folders. Copy it wherever you want it:
+
+```bash
+git clone https://github.com/kopon1/app-best-practices
+cp -r app-best-practices/skills/app-best-practices ~/.claude/skills/   # all projects
+cp -r app-best-practices/skills/app-best-practices .claude/skills/     # one project
+```
+
+</details>
 
 Verify it loaded by asking Claude: `what skills do you have?`
 
@@ -122,7 +131,7 @@ the reference files directly — they're plain markdown, and the skill explicitl
 instructs Claude to match your codebase's existing patterns over its own
 suggestions.
 
-To add a topic: create `references/your-topic/SKILL.md` and add a row to the
+To add a topic: create `skills/app-best-practices/references/your-topic.md` and add a row to the
 router table in `SKILL.md`. Match the existing format (`## Section` headings,
 `- [ ]` items) so it reads consistently.
 

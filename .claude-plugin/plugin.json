@@ -1,0 +1,25 @@
+{
+  "name": "app-best-practices",
+  "version": "1.0.0",
+  "description": "Checklists for the expected-but-forgotten parts of an app — empty states, delete confirmations, undo, loading feedback, AI chat UX, routing, security, legal and 18 more. Stops agents shipping the happy path and calling it done.",
+  "author": {
+    "name": "kopon1",
+    "url": "https://github.com/kopon1"
+  },
+  "homepage": "https://github.com/kopon1/app-best-practices",
+  "repository": "https://github.com/kopon1/app-best-practices",
+  "license": "MIT",
+  "keywords": [
+    "best-practices",
+    "ux",
+    "checklists",
+    "code-review",
+    "accessibility",
+    "security",
+    "frontend",
+    "product-quality"
+  ],
+  "skills": [
+    "./skills/app-best-practices"
+  ]
+}
