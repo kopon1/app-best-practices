@@ -1,0 +1,51 @@
+name: Missing item
+description: Something every app needs that no checklist mentions
+title: "[Missing] "
+labels: ["missing-item"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The bar: it should be something users **expect**, that teams
+        **routinely forget**. Preferences and stylistic choices are usually
+        declined — see [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md).
+
+  - type: input
+    id: file
+    attributes:
+      label: Which file should it go in
+      description: Or "not sure" / "needs a new file"
+      placeholder: references/forms/SKILL.md
+    validations:
+      required: true
+
+  - type: textarea
+    id: item
+    attributes:
+      label: The item
+      description: >
+        Write it as a checklist line if you can. State the failure mode, not
+        just the rule.
+      placeholder: >
+        - [ ] Password managers can fill the form — correct autocomplete tokens
+        are set. Without them, users retype credentials and abandon signup.
+    validations:
+      required: true
+
+  - type: textarea
+    id: consequence
+    attributes:
+      label: What goes wrong without it
+      description: A concrete failure a real user would notice.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: This applies to most apps, not just my stack or domain
+          required: true
+        - label: I searched the other reference files and it isn't already covered
+          required: true

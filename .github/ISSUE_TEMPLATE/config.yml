@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security or compliance guidance that could cause harm
+    url: https://github.com/kopon1/app-best-practices/security/advisories/new
+    about: >
+      If following a checklist would make an application insecure or
+      non-compliant, report it privately here rather than in a public issue.
+  - name: Contributing guide
+    url: https://github.com/kopon1/app-best-practices/blob/main/CONTRIBUTING.md
+    about: House style, what's most useful, and what's likely to be declined.
+  - name: Question or discussion
+    url: https://github.com/kopon1/app-best-practices/discussions
+    about: >
+      For "should this be a checklist item?" and other open-ended questions.

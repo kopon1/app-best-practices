@@ -1,0 +1,63 @@
+name: Correction
+description: Something in a checklist is wrong, outdated, or superseded
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Corrections are the highest-value contribution to this project. A
+        checklist that is confidently wrong is worse than one that is missing
+        an item, because people act on it.
+
+        If the issue is that following the guidance would make an app
+        **insecure**, please read [SECURITY.md](../blob/main/SECURITY.md)
+        first — some reports are better made privately.
+
+  - type: input
+    id: file
+    attributes:
+      label: File
+      description: Which reference file, and which section
+      placeholder: references/performance/SKILL.md — "Core Web Vitals"
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: What it currently says
+      description: Quote the line or item
+    validations:
+      required: true
+
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: >
+        A link supporting the correction — a spec, standard, official docs, or
+        the announcement that changed it. Required for anything with a
+        threshold, version, or date.
+      placeholder: https://
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Consequence of following the current guidance
+      options:
+        - Insecure or non-compliant application
+        - Broken or degraded user experience
+        - Wasted effort, but nothing breaks
+        - Cosmetic or imprecise wording
+    validations:
+      required: true

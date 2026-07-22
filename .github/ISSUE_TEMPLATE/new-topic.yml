@@ -1,0 +1,58 @@
+name: New topic
+description: Propose a new reference file
+title: "[Topic] "
+labels: ["new-topic"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please open this **before** writing the file. Scope creep and two files
+        covering the same ground are the main risks to this project staying
+        useful, and they're much easier to sort out now than in review.
+
+  - type: input
+    id: name
+    attributes:
+      label: Proposed file name
+      placeholder: references/realtime-collaboration/SKILL.md
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: What it would cover
+      description: A rough section list is ideal.
+    validations:
+      required: true
+
+  - type: textarea
+    id: trigger
+    attributes:
+      label: Router entry
+      description: >
+        When should this file load? This becomes the trigger description in the
+        router table in SKILL.md.
+      placeholder: Presence, comments, mentions, live cursors, conflict handling
+    validations:
+      required: true
+
+  - type: textarea
+    id: overlap
+    attributes:
+      label: Overlap with existing files
+      description: >
+        Which existing files come closest, and why isn't this a section inside
+        one of them?
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: This is framework-agnostic and applies beyond one stack
+          required: true
+        - label: I think it needs its own file rather than a section elsewhere
+          required: true
