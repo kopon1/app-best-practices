@@ -1,6 +1,17 @@
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.gif"><img src="assets/banner.webp" alt="A pixel-art fox walks past signs reading empty state, loading, undo, error state and dark mode, ticking each one off." width="100%"></picture>
+
 # App Best Practices
 
 A Claude Code skill that stops your AI from shipping half-finished features.
+
+Ask for "a delete button on each row" and the checklists change what done means:
+
+| Happy path only | With the checklists |
+|---|---|
+| Click, and the row is gone | An undo toast, or a dialog that says exactly what will be lost |
+| Nothing happens while it saves | The button shows a busy state and can't be clicked twice |
+| A failed delete looks like it worked | The row comes back with an error message |
+| Deleting the last row leaves a blank page | An empty state that says what to do next |
 
 ## About
 
