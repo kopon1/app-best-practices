@@ -183,8 +183,10 @@ expectations. To report guidance that could cause real harm, see
 ## Notes
 
 - **Standards drift.** Files citing dated requirements — OWASP, Core Web Vitals,
-  privacy law, PCI, email sender rules — were verified in July 2026. Re-check
-  anything with a date before relying on it.
+  privacy law, PCI, email sender rules — were verified in July 2026. The EU
+  accessibility standard, EU AI Act, FTC cancellation and ADA Title II entries
+  were re-checked in December 2026. Re-check anything with a date before relying
+  on it.
 - **Not legal advice.** `legal-and-compliance` is engineering guidance for
   spotting obligations, not a substitute for counsel. Jurisdiction varies.
 - **Security guidance is defensive only.**
