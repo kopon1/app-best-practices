@@ -102,6 +102,11 @@ stricter one or geo-vary deliberately.
       but **build to WCAG 2.2 AA now**; it also covers the 2.1 AA that US ADA
       Title III claims lean on. Publish an accessibility statement with a working
       feedback channel. See `accessibility.md`.
+- [ ] **Selling to US state or local government, public schools or universities?**
+      ADA Title II requires their web content and mobile apps to meet WCAG 2.1
+      AA, including what vendors provide. The dates moved back a year: 26 April
+      2027 for populations of 50,000 or more, 26 April 2028 for smaller entities
+      and special districts. Expect it in the contract before then.
 - [ ] **EU AI Act Article 50 transparency has applied since 2 August 2026**: tell
       users when they are interacting with an AI system, mark AI-generated or
       manipulated content machine-readably, label deepfakes. The extra time to

@@ -19,6 +19,8 @@ Because this project is documentation, versioning is interpreted as:
 - README banner, and a before/after example at the top of the page.
 - A check on every pull request that cross-references resolve and that the router
   and README list every checklist.
+- `legal-and-compliance`: ADA Title II requirements and dates for products used
+  by US state and local government.
 
 ### Changed
 
