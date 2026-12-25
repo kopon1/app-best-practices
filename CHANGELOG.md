@@ -17,6 +17,8 @@ Because this project is documentation, versioning is interpreted as:
 ### Added
 
 - README banner, and a before/after example at the top of the page.
+- A check on every pull request that cross-references resolve and that the router
+  and README list every checklist.
 
 ## [1.0.0] - 2026-07-22
 

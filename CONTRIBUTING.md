@@ -1,7 +1,8 @@
 # Contributing
 
 Thanks for helping. This project is a set of checklists, so contributing means
-writing or correcting prose — no build, no tests, no toolchain.
+writing or correcting prose — no build and no toolchain, just an automatic link
+check.
 
 ## What's most useful
 
@@ -69,7 +70,8 @@ what anyone ships.
 - One topic per PR. A PR touching eight files is hard to review and usually
   contains one good change and seven arguable ones.
 - Say what problem the change solves. For corrections, link the source.
-- Verify your cross-links resolve and the router lists any new file.
+- Verify your cross-links resolve and the router lists any new file. This runs on
+  every PR; to run it yourself: `python3 .github/scripts/check_links.py`.
 
 ## Code of Conduct
 
