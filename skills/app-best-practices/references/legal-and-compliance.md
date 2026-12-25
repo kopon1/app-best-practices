@@ -102,10 +102,11 @@ stricter one or geo-vary deliberately.
       but **build to WCAG 2.2 AA now**; it also covers the 2.1 AA that US ADA
       Title III claims lean on. Publish an accessibility statement with a working
       feedback channel. See `accessibility.md`.
-- [ ] **EU AI Act Article 50 transparency applies from 2 August 2026**: tell
+- [ ] **EU AI Act Article 50 transparency has applied since 2 August 2026**: tell
       users when they are interacting with an AI system, mark AI-generated or
-      manipulated content machine-readably, label deepfakes. Systems already on
-      market get until 2 December 2026 to mark. Some US states require bot
+      manipulated content machine-readably, label deepfakes. The extra time to
+      add marking to systems already on the market **ended on 2 December 2026**,
+      so an older product is no longer exempt. Some US states require bot
       disclosure separately.
 - [ ] Automated decisions with significant effects need notice, an explanation
       path and opt-out or human review — GDPR Article 22, and California's ADMT
