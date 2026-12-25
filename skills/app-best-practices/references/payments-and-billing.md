@@ -82,8 +82,9 @@ jurisdiction; this is engineering guidance, not legal or tax advice.
       cancellation, and the EU withdrawal button under Directive (EU) 2023/2673
       applies from 19 June 2026 alongside Germany's cancellation button. The US
       FTC click-to-cancel rule was **vacated by the Eighth Circuit in July
-      2025** and is being re-proposed — not in force, but ROSCA, state ARLs, and
-      deceptive-practice enforcement still bite.
+      2025**. The FTC asked for comments on a replacement in March 2026, which is
+      an early step and not a rule. ROSCA, state ARLs, and deceptive-practice
+      enforcement still bite.
 - [ ] A retention offer is fine — but the cancel button stays visible and
       working on the same screen. One offer, one screen, no maze.
 - [ ] Confirm what cancelling means (access until <date>, no further charges,
