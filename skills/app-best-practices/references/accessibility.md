@@ -20,6 +20,9 @@ faster for everyone.
 - [ ] Focus order matches visual order.
 - [ ] **Visible focus indicator** on every focusable element. Never
       `outline: none` without a replacement.
+- [ ] The focused element isn't hidden behind a sticky header, cookie banner or
+      chat bubble. A visible focus ring under a toolbar helps nobody (WCAG 2.2,
+      2.4.11).
 - [ ] No keyboard traps — you can always Tab out (except intentional modal traps,
       which Escape releases).
 - [ ] Escape closes overlays, cancels inline edits, clears search.
@@ -62,11 +65,24 @@ faster for everyone.
 
 ## Touch and pointer
 
-- [ ] Targets ≥ 44×44px with ≥ 8px spacing.
+- [ ] Targets ≥ 44×44px with ≥ 8px spacing. The WCAG 2.2 AA minimum is 24×24px or
+      equivalent spacing (2.5.8) — a floor for dense tables, not a goal.
 - [ ] No hover-only functionality — touch devices have no hover.
 - [ ] Gestures have a button alternative (swipe-to-delete also needs a menu item).
+- [ ] Anything dragged also works with single taps or clicks: reorder has "Move
+      up / Move down", a slider takes a typed value (2.5.7). Keyboard support
+      alone doesn't cover someone who can tap but not drag.
 - [ ] Don't place destructive actions adjacent to common ones.
 - [ ] Safe-area insets respected on notched devices.
+
+## Memory and effort
+
+- [ ] **Sign-in doesn't depend on remembering or transcribing.** Password managers
+      and paste work in every field, including one-time codes. Blocking paste
+      locks people out and weakens passwords (3.3.8).
+- [ ] Don't ask for the same thing twice in one flow — prefill it or offer "same as
+      billing address" (3.3.7).
+- [ ] Help, contact and chat links sit in the same place on every page (3.2.6).
 
 ## Quick check
 
