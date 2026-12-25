@@ -33,6 +33,7 @@ Because this project is documentation, versioning is interpreted as:
   content ended on 2 December 2026.
 - `payments-and-billing`: the FTC click-to-cancel replacement is at the
   advance-notice stage, not re-proposed.
+- The link check pins its action to a commit, as `security` recommends.
 
 ## [1.0.0] - 2026-07-22
 
