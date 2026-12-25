@@ -24,6 +24,8 @@ Because this project is documentation, versioning is interpreted as:
 
 - `legal-and-compliance`: EN 301 549 v4.1.1 is published and uses WCAG 2.2; it
   was listed as expected.
+- `legal-and-compliance`: the EU AI Act grace period for marking AI-generated
+  content ended on 2 December 2026.
 
 ## [1.0.0] - 2026-07-22
 
