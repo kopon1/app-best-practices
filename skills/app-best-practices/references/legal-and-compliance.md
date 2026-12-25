@@ -96,10 +96,12 @@ stricter one or geo-vary deliberately.
 
 - [ ] **Accessibility is a legal obligation.** The European Accessibility Act
       has applied since 28 June 2025 to consumer e-commerce, banking, transport,
-      ebooks and more; conformity runs through EN 301 549, today aligned to WCAG
-      2.1 AA, with a v4.1.1 update carrying WCAG 2.2 expected. US ADA Title III
-      litigation makes 2.1 AA the floor too. Publish an accessibility statement
-      with a working feedback channel. See `accessibility.md`.
+      ebooks and more. The standard behind it, EN 301 549, moved to WCAG 2.2 in
+      v4.1.1 (September 2026). That version only gives a presumption of
+      conformity once it is cited in the Official Journal, so check its status —
+      but **build to WCAG 2.2 AA now**; it also covers the 2.1 AA that US ADA
+      Title III claims lean on. Publish an accessibility statement with a working
+      feedback channel. See `accessibility.md`.
 - [ ] **EU AI Act Article 50 transparency applies from 2 August 2026**: tell
       users when they are interacting with an AI system, mark AI-generated or
       manipulated content machine-readably, label deepfakes. Systems already on
