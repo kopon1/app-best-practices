@@ -21,6 +21,9 @@ Because this project is documentation, versioning is interpreted as:
   and README list every checklist.
 - `legal-and-compliance`: ADA Title II requirements and dates for products used
   by US state and local government.
+- `accessibility`: the six WCAG 2.2 criteria at levels A and AA — focus not
+  obscured, dragging, target size, consistent help, redundant entry and
+  accessible sign-in.
 
 ### Changed
 
