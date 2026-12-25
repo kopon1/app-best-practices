@@ -20,6 +20,11 @@ Because this project is documentation, versioning is interpreted as:
 - A check on every pull request that cross-references resolve and that the router
   and README list every checklist.
 
+### Changed
+
+- `legal-and-compliance`: EN 301 549 v4.1.1 is published and uses WCAG 2.2; it
+  was listed as expected.
+
 ## [1.0.0] - 2026-07-22
 
 Initial release. 25 reference files plus a router.
