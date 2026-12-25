@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Members, without the checklists</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+  th, td { text-align: left; padding: 8px; border-bottom: 1px solid #ddd; }
+</style>
+</head>
+<body>
+<h1>Members</h1>
+<input id="search" placeholder="Search">
+<table>
+  <thead><tr><th>Name</th><th>Email</th><th></th></tr></thead>
+  <tbody id="body"></tbody>
+</table>
+<script src="server.js"></script>
+<script>
+  let members = [];
+  const render = () => {
+    const query = search.value.toLowerCase();
+    body.innerHTML = members
+      .filter((m) => m.name.toLowerCase().includes(query))
+      .map((m) => `<tr><td>${m.name}</td><td>${m.email}</td><td><button onclick="removeMember(${m.id})">Remove</button></td></tr>`)
+      .join("");
+  };
+  async function removeMember(id) {
+    members = members.filter((m) => m.id !== id);
+    render();
+    await server.remove(id);
+  }
+  search.oninput = render;
+  server.list().then((list) => { members = list; render(); });
+</script>
+</body>
+</html>

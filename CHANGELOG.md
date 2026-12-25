@@ -24,6 +24,7 @@ Because this project is documentation, versioning is interpreted as:
 - `accessibility`: the six WCAG 2.2 criteria at levels A and AA — focus not
   obscured, dragging, target size, consistent help, redundant entry and
   accessible sign-in.
+- A worked example: the same members table with and without the checklists.
 
 ### Changed
 

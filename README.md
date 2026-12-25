@@ -13,6 +13,8 @@ Ask for "a delete button on each row" and the checklists change what done means:
 | A failed delete looks like it worked | The row comes back with an error message |
 | Deleting the last row leaves a blank page | An empty state that says what to do next |
 
+See it working: [the same members table, built both ways](examples/README.md).
+
 ## About
 
 The gap between a demo and a product is never the happy path. It's the forty
