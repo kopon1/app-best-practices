@@ -26,6 +26,8 @@ Because this project is documentation, versioning is interpreted as:
   was listed as expected.
 - `legal-and-compliance`: the EU AI Act grace period for marking AI-generated
   content ended on 2 December 2026.
+- `payments-and-billing`: the FTC click-to-cancel replacement is at the
+  advance-notice stage, not re-proposed.
 
 ## [1.0.0] - 2026-07-22
 
