@@ -1,6 +1,6 @@
 {
   "name": "app-best-practices",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Checklists for the expected-but-forgotten parts of an app — empty states, delete confirmations, undo, loading feedback, AI chat UX, routing, security, legal and 18 more. Stops agents shipping the happy path and calling it done.",
   "author": {
     "name": "kopon1",
