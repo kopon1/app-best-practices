@@ -14,6 +14,10 @@ Because this project is documentation, versioning is interpreted as:
 
 ## [Unreleased]
 
+### Added
+
+- README banner, and a before/after example at the top of the page.
+
 ## [1.0.0] - 2026-07-22
 
 Initial release. 25 reference files plus a router.
