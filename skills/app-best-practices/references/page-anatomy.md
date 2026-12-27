@@ -128,3 +128,12 @@ in-app somewhere (account menu or settings) even with no footer at all.
 From 320px to ultrawide, non-negotiable: home/brand, search, the current page's
 primary action, account and sign-out, notifications, and every primary
 destination. If any of those exist only above 1024px, mobile is a worse app.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Cover the content area. Can you still tell where you are and how to leave?
+2. Shrink the window to 320px. Can you still reach every item in the navigation?
+3. Open a page with almost no content and one with a lot. Does the footer sit
+   right in both?
