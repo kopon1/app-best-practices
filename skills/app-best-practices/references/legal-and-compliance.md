@@ -136,3 +136,13 @@ stricter one or geo-vary deliberately.
 This is engineering guidance, not legal advice. Obligations vary by
 jurisdiction, sector, company size and how you process data, and the dates above
 move. Have counsel review anything you ship that relies on it.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Refuse all optional cookies, then check the network tab. Did any tracker still
+   load?
+2. Find how to delete an account and download its data, starting from the home
+   page. Can a user do it alone?
+3. Unsubscribe from a marketing email. Does it work without signing in?
