@@ -128,3 +128,13 @@ and back-button behavior live in `navigation-and-state.md`.
       content is measurable, same-route param changes preserve it.
 - [ ] Route changes move focus to the new main heading and announce it — an SPA
       navigation is otherwise silent (`accessibility.md`).
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Type a wrong address. Does the page help, and does it return a real 404 status?
+2. Open a protected link while signed out, then sign in. Do you end up at that
+   link?
+3. Rename something that has its name in the address. Does the old link still
+   work?
