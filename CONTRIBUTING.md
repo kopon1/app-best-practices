@@ -39,7 +39,8 @@ and inconsistent structure degrades how well it follows them.
 - `## Section` headings. Items as `- [ ] ` checklist lines.
 - Wrap around 80 characters. Indent continuation lines 6 spaces so they align
   under the text.
-- Keep files under roughly 130 lines. If a topic outgrows that, it's two topics.
+- Keep files under roughly 150 lines, and end each with a `## Quick check`: three
+  things to try by hand. If a topic outgrows that, it's two topics.
 - **State the failure mode, not just the rule.** This is the single most
   important style rule.
   - Weak: "Ensure proper authorization is implemented."
