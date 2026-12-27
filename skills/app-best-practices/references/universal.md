@@ -87,3 +87,11 @@ Before finishing a feature, verify against the rest of the app:
 - Lorem ipsum, `TODO`, or test data in a shipped path.
 - Console logs on user actions.
 - Layout that shifts after data loads (reserve the space).
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Go through the feature with the network off. Does anything fail without a word?
+2. Do the main action twice in a row, fast. Is the result still right?
+3. Hand it to someone who hasn't seen it and stay quiet. Where do they stop?
