@@ -77,3 +77,13 @@ CSV specifics:
 - [ ] Signed, expiring URLs for private files; permission checked at generation
       *and* at fetch.
 - [ ] Errors surface in the UI, not as a broken download or a blank tab.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Export, then import the same file. Do you get the same data, with no
+   duplicates?
+2. Import a file with one broken row in the middle. Does it say which row and what
+   happened to the others?
+3. Open the export in a spreadsheet. Are accents, long numbers and dates intact?
