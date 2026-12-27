@@ -88,3 +88,11 @@ Test every list/detail view against these:
 - [ ] Very small viewport and very large viewport.
 - [ ] Slow connection (throttle and look at it once).
 - [ ] Content that arrives out of order.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Open the screen with a brand new account. Does it say what to do first?
+2. Make the main request fail. Is there a message and a way to try again?
+3. Put a 200-character name with no spaces in it. Does the layout hold?
