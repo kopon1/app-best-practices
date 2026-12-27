@@ -128,3 +128,12 @@ separately. INP replaced FID as a Core Web Vital in March 2024.
       enforce them in CI so regressions fail the build.
 - [ ] **Exceed a budget and there are three options: remove, defer, or raise it
       on the record.** Silently exceeding it is how every slow app got slow.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Load the page on a mid-range phone over 4G. When can you first read something
+   useful, and when can you tap?
+2. Watch the page load without touching it. Does anything jump?
+3. Type quickly in the busiest input. Does the text keep up?
