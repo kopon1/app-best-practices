@@ -85,3 +85,12 @@ Full treatment in `destructive-actions.md`. Minimum:
 - [ ] Stable keys — never index-based keys on a reorderable/filterable list.
 - [ ] Optimistic items get a temporary ID that's reconciled, and can't be
       double-acted-on before the server responds.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Create something, then reload. Is it there, once, and easy to find?
+2. Open the same record in two tabs, change both and save both. Does the second
+   save warn before overwriting?
+3. Delete the last item on a page. Does the list land somewhere sensible?
