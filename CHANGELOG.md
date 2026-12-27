@@ -14,6 +14,13 @@ Because this project is documentation, versioning is interpreted as:
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-27
+
+### Added
+
+- A quick check at the end of 21 checklists: three things to try by hand before
+  calling the work done.
+
 ## [1.1.0] - 2026-12-25
 
 ### Added
@@ -109,6 +116,6 @@ Standards cited in this release were verified against public sources in July
 PCI DSS 4.0.1, EU AI Act Article 50, the European Accessibility Act, and
 current bulk-sender email requirements.
 
-[Unreleased]: https://github.com/kopon1/app-best-practices/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/kopon1/app-best-practices/compare/v1.2.0...HEAD
 [1.1.0]: https://github.com/kopon1/app-best-practices/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/kopon1/app-best-practices/releases/tag/v1.0.0
