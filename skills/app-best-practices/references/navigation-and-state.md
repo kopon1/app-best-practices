@@ -84,3 +84,13 @@ Remember, per user, without being asked:
 Never remember: destructive-action confirmations ("don't ask again" on a delete
 is a trap), or anything that changes what data is shown without an obvious
 indicator.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Copy the address, open it in a private window and sign in. Do you land on the
+   same view?
+2. Press Back from a modal, a filter and a detail page. Does each go where you
+   expect?
+3. Reload in the middle of a task. What was lost?
