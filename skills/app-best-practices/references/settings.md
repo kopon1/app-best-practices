@@ -99,3 +99,13 @@ applies; the ordering below is a reasonable default (most-used first).
 - [ ] Mobile: sections list → detail, not a cramped desktop layout.
 - [ ] Setting labels describe the effect, not the mechanism, and say what the
       default is where non-obvious.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Change one setting, leave, and come back. Did it stick, and was it clear when
+   it saved?
+2. Look for one setting without knowing its name. Can you find it in ten seconds?
+3. Change something risky, such as the email address. Is the user asked to prove
+   it's them?
