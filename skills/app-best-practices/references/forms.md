@@ -95,3 +95,12 @@
       hard limit, and it warns before it blocks.
 - [ ] **Toggles** apply immediately (with feedback) or are part of a form with
       Save — decide and be consistent; never ambiguous.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Fill the form with mistakes and submit. Does focus go to the first problem,
+   with the rest of the input kept?
+2. Fill it using only autofill and the Enter key. Does it work?
+3. Start typing, then press Back. Is there a warning, or is the draft saved?
