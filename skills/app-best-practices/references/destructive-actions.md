@@ -84,3 +84,12 @@ These get forgotten because they don't say "delete":
 - [ ] Soft-delete has an actual purge policy, and it's documented.
 - [ ] Deletes are logged/auditable for shared resources — "who deleted the
       client's file" is a question that gets asked.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Click Delete by accident. How many steps does it take to get everything back?
+2. Read the confirm dialog without looking at the page behind it. Does it name
+   what will be lost?
+3. Call the delete endpoint directly as a user without permission. Is it refused?
