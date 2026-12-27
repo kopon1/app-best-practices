@@ -80,3 +80,14 @@
 - [ ] Progressive: ask for setup info when it's needed, not all at signup.
 - [ ] Skippable, resumable, and not shown again once done.
 - [ ] Sample/demo data or a template so the product isn't blank on day one.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Copy a link from one account and open it signed in as another. Is it refused by
+   the server, not just hidden?
+2. Let the session expire with a half-filled form open. Does signing in bring the
+   user back to it?
+3. Reset a password with an email that has no account. Does the message avoid
+   saying so?
