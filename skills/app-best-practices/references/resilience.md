@@ -77,3 +77,13 @@ Not a perf guide — just the ones that read as bugs:
 - [ ] Long lists virtualized; large images sized and lazy-loaded.
 - [ ] No blocking synchronous work on the main thread during typing or scrolling.
 - [ ] Bundle the initial route only; code-split the rest.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Block one API in the browser's network tab. Does the rest of the page keep
+   working?
+2. Click quickly between two items. Does the slower first answer ever replace the
+   second?
+3. Send the same request twice. Is the result the same as sending it once?
