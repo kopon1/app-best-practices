@@ -128,3 +128,12 @@ language today, these are the decisions that are expensive to reverse.
 
 Wording and tone: `content-and-microcopy.md`. Language attributes and
 screen-reader naming: `accessibility.md`.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Make every string 40% longer. Does anything overlap, wrap badly or get cut off?
+2. Set the device to a time zone on another day. Are dates and deadlines still
+   right?
+3. Switch to a right-to-left language. Do the layout and the arrows flip?
