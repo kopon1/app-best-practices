@@ -103,3 +103,11 @@ AI-specific.
       order, optimistic with rollback.
 - [ ] Expandable rows keep their expanded state on re-render, not on refetch
       necessarily — but don't collapse everything on a poll.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Load it with zero rows, one row and ten thousand rows. Is each one usable?
+2. Filter, sort, open an item and press Back. Is the list exactly as you left it?
+3. Search for something that isn't there. Does it say so and offer a way out?
