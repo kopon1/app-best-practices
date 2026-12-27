@@ -128,3 +128,12 @@ Three layers. Components reference only the middle one.
 | Several different blues across components | Semantic tokens only |
 | Layout jumps as data or images load | Reserve height, aspect-ratio boxes |
 | Dark mode is grey-on-grey mush | Re-map tokens, lighten by elevation |
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Blur the screen or squint. Is the most important thing still the most
+   noticeable?
+2. List every font size, gray and gap on the page. Are they all from the scale?
+3. Switch to dark mode. Can you still read everything and see where cards end?
