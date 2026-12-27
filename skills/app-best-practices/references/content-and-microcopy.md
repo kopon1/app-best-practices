@@ -128,3 +128,12 @@ why it's empty.**
       trivialises the user's problem. Same for "An unknown error occurred" as a
       final answer — if it's truly unknown, still say what the user can do.
 - [ ] Unformatted counts (`1 items`) or a raw enum (`IN_PROGRESS`) in the UI.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Read only the buttons on the page. Can you tell what each one will do?
+2. Read every error aloud. Does it say what happened and what to do next?
+3. Search the code for "Something went wrong", "Submit" and "TODO". Replace what
+   you find.
