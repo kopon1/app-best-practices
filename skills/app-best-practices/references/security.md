@@ -128,3 +128,13 @@ L2 for anything holding personal or business data).
       supervisory authority, US state laws vary, contracts are often stricter.
       Involve counsel immediately (`legal-and-compliance.md`).
 - [ ] Postmortem against the control that failed, not the person who missed it.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Change an ID in the address or request to one that belongs to someone else. Are
+   you refused?
+2. Save `<img src=x onerror=alert(1)>` in every text field. Does it show as plain
+   text everywhere?
+3. Search the built JavaScript for your secret keys. Is any of them there?
