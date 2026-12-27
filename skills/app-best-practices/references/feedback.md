@@ -106,3 +106,13 @@ Where feedback belongs:
 - [ ] Haptics on mobile for confirm/destructive/success — subtle.
 - [ ] Respect `prefers-reduced-motion`: no large transitions, no parallax, keep
       opacity fades.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Slow the network to 3G and click everything once. Does each click show a
+   response right away?
+2. Double-click the main button. Did the action run once?
+3. Look away for five seconds after saving, then look back. Can you tell whether
+   it worked?
