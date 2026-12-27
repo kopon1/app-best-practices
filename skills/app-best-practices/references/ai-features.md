@@ -233,3 +233,14 @@ Composer behavior:
 - [ ] Track cost per feature. It's the thing that surprises teams.
 - [ ] Streaming errors after a 200 status are a real case — the HTTP status
       already succeeded. Handle errors in the stream body.
+
+## Quick check
+
+Three things to try before calling it done:
+
+1. Ask something that needs a long answer and press Stop halfway. Does the partial
+   answer stay?
+2. Turn off the network mid-answer. Is there a clear way to retry without
+   retyping?
+3. Ask for something the app can't do. Does it say so instead of inventing an
+   answer?
